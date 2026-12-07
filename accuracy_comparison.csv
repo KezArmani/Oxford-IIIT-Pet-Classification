@@ -1,0 +1,3 @@
+Approach,Best validation accuracy (%),Test accuracy (%),Test loss
+Frozen backbone,90.76086956521739,88.63450531479967,0.4063335742164808
+Fine-tuned layer4,92.52717391304348,89.53393295175798,0.3756062966109167
