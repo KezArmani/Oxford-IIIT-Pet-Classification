@@ -63,19 +63,19 @@ points, resulting in 33 additional correct predictions.
 
 ## Accuracy Comparison
 
-![Accuracy Comparison](results/accuracy_comparison.png)
+![Accuracy Comparison](accuracy_comparison.png)
 
 ## Learning Curves
 
-![Learning Curves](results/learning_curves.png)
+![Learning Curves](learning_curves.png)
 
 ## Confusion Matrix
 
-![Confusion Matrix](results/confusion_matrix.png)
+![Confusion Matrix](confusion_matrix.png)
 
 ## Sample Predictions
 
-![Sample Predictions](results/sample_predictions.png)
+![Sample Predictions](sample_predictions.png)
 
 ## Key Lessons Learned
 
